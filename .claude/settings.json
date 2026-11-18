@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/bib_sync.py:*)",
+      "Bash(python3 scripts/suggest_links.py:*)",
+      "Bash(python3 scripts/check_versions.py:*)",
+      "Bash(python3 scripts/doctor.py:*)",
+      "Bash(scripts/autocommit.sh:*)",
+      "Bash(bash scripts/autocommit.sh:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git pull:*)",
+      "Bash(git push)",
+      "WebSearch",
+      "WebFetch"
+    ],
+    "deny": [
+      "Edit(References/library.bib)",
+      "Write(References/library.bib)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git reset --hard:*)",
+      "Read(.env)"
+    ]
+  },
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/scripts/autocommit.sh\" --push \"vault: auto-save at end of Claude session\""
+          }
+        ]
+      }
+    ]
+  }
+}

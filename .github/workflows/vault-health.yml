@@ -1,0 +1,24 @@
+# On every push: check that the bibliography and the paper notes match and that
+# no wiki-link is broken. Results appear in the run summary; the build never fails,
+# it only warns, so a half-finished note never blocks a push.
+name: Vault health
+
+on:
+  push:
+    paths:
+      - "**.md"
+      - "References/**"
+  workflow_dispatch:
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bibliography vs notes
+        run: python3 scripts/bib_sync.py --no-report >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Broken links
+        run: python3 scripts/suggest_links.py --broken-only --no-report >> "$GITHUB_STEP_SUMMARY" || true

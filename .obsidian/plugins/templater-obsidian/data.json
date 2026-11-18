@@ -1,0 +1,20 @@
+{
+  "templates_folder": "Templates",
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": true,
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "Concepts",
+      "template": "Templates/concept-note.md"
+    },
+    {
+      "folder": "Questions",
+      "template": "Templates/question-note.md"
+    },
+    {
+      "folder": "Inbox",
+      "template": "Templates/thinking-note.md"
+    }
+  ]
+}

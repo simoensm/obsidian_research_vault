@@ -1,0 +1,58 @@
+{
+  "collapse-filter": false,
+  "search": "-path:Templates -path:Guide -path:Agent",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:Papers",
+      "color": {
+        "a": 1,
+        "rgb": 2849721
+      }
+    },
+    {
+      "query": "path:Concepts",
+      "color": {
+        "a": 1,
+        "rgb": 13197059
+      }
+    },
+    {
+      "query": "path:Projects",
+      "color": {
+        "a": 1,
+        "rgb": 4102991
+      }
+    },
+    {
+      "query": "path:Courses",
+      "color": {
+        "a": 1,
+        "rgb": 9329860
+      }
+    },
+    {
+      "query": "path:Questions",
+      "color": {
+        "a": 1,
+        "rgb": 12756480
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.5,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1,
+  "close": true
+}

@@ -1,0 +1,36 @@
+# Obsidian: local window layout and cache (differs per computer)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# Obsidian Git plugin keeps its own settings per computer
+.obsidian/plugins/obsidian-git/data.json
+
+# PDFs stay in Zotero (large and often copyrighted)
+*.pdf
+
+# Claude Code: personal settings (the shared ones are .claude/settings.json)
+.claude/settings.local.json
+
+# Secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# System files
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
