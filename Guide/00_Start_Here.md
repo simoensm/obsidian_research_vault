@@ -4,8 +4,7 @@ type: guide
 
 # Start here
 
-This vault is a complete research workspace. It connects four tools so that every source you read
-becomes a note, every note is connected to the others, and nothing is ever lost.
+This vault is a complete research workspace. It connects four tools so that every source you read becomes a note, every note is connected to the others, and nothing is ever lost.
 
 | Tool | Its job in one sentence |
 |------|-------------------------|
@@ -20,8 +19,6 @@ becomes a note, every note is connected to the others, and nothing is ever lost.
 - **Researchers**: literature reviews, reading groups, a paper or a PhD.
 - **Professionals**: client research, market studies, technical reports, keeping up with a field.
 
-You do not need to be technical. Each setup page tells you exactly what to click.
-
 ## Read the guide in this order
 
 1. [[01_How_It_All_Fits_Together]] - the big picture (5 minutes, read this first)
@@ -35,6 +32,7 @@ You do not need to be technical. Each setup page tells you exactly what to click
 9. [[09_Automation]] - automatic commits, weekly version checks, health checks
 10. [[10_Adapt_To_Your_Field]] - examples for law, medicine, business, humanities, engineering
 11. [[11_Troubleshooting]] - when something does not work
+12. [[12_Doing_Good_Research]] - research and thesis method: questions, literature, methods, planning, writing
 
 Setup takes about 45 minutes the first time. After that, adding a paper takes two minutes.
 
@@ -62,6 +60,8 @@ your-vault/
   Courses/             lecture notes, one folder per course
   Questions/           answers worth keeping, with sources
   Inbox/               quick thoughts to sort later
+  Brainstorm/          idea bank, idea notes, brainstorm sessions
+  Drafts/              writing drafts before they go into a project
   Daily Notes/         optional daily log
   References/          library.bib, exported automatically from Zotero
   Templates/           note templates used by Obsidian and the agent
@@ -72,5 +72,4 @@ your-vault/
   .obsidian/           Obsidian settings and plugins
 ```
 
-The example notes (`Vaswani2017_Attention`, `He2016_Deep`, `Self_Attention`, `Example Project`) show
-what finished notes look like. Delete them when you are ready, or let the agent do it during `/setup-vault`.
+The example notes (`Vaswani2017_Attention`, `He2016_Deep`, `Self_Attention`, `Example Project`) show what finished notes look like. Delete them when you are ready, or let the agent do it during `/setup-vault`.

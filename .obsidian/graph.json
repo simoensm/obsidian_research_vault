@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "-path:Templates -path:Guide -path:Agent",
+  "search": "-path:Templates -path:Guide -path:Agent -path:Papers/fulltext",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -41,6 +41,20 @@
         "a": 1,
         "rgb": 12756480
       }
+    },
+    {
+      "query": "path:Brainstorm",
+      "color": {
+        "a": 1,
+        "rgb": 14239884
+      }
+    },
+    {
+      "query": "path:Drafts",
+      "color": {
+        "a": 1,
+        "rgb": 8030873
+      }
     }
   ],
   "collapse-display": false,
@@ -53,6 +67,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 1,
+  "scale": 1.3338655868842235,
   "close": true
 }

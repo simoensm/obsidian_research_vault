@@ -10,6 +10,11 @@
 # PDFs stay in Zotero (large and often copyrighted)
 *.pdf
 
+# Full text extracted from PDFs: copyrighted, and regenerated any time with
+# scripts/extract_fulltext.py. Delete this line if your repository is private and you
+# want the text backed up on GitHub too.
+Papers/fulltext/
+
 # Claude Code: personal settings (the shared ones are .claude/settings.json)
 .claude/settings.local.json
 

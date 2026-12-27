@@ -12,8 +12,7 @@ tags: [project, example]
 # Example Project
 
 > [!example] Example project
-> Each project gets its own folder under `Projects/` with a `00_Project_Home.md` note.
-> Copy this folder, rename it, and use `Templates/project-home.md` for new projects.
+> Each project gets its own folder under `Projects/` with a `00_Project_Home.md` note. Copy this folder, rename it, and use `Templates/project-home.md` for new projects.
 
 ## Goal
 

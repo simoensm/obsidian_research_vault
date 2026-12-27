@@ -18,6 +18,8 @@ Welcome to your research vault. Start with [[Guide/00_Start_Here|the guide]] if 
 | Courses | Lecture notes, one folder per course | [[Courses/_Courses_Index]] |
 | Questions | Answers you (or the agent) wrote, with sources | [[Questions/_Questions_Index]] |
 | Inbox | Quick thoughts to sort later | folder `Inbox/` |
+| Brainstorm | Ideas and brainstorm sessions | [[Brainstorm/_Brainstorm_Index]] |
+| Drafts | Writing before it is good | [[Drafts/_Drafts_Index]] |
 | Daily Notes | Optional daily log | folder `Daily Notes/` |
 | Agent | The AI agent's memory and reports | [[Agent/Memory]] |
 
@@ -29,6 +31,25 @@ FROM "Papers"
 WHERE type = "paper" AND status = "unread"
 SORT relevance ASC, file.ctime DESC
 LIMIT 10
+```
+
+## Project planners
+
+```dataview
+TABLE project, deadline, status
+FROM "Projects"
+WHERE type = "plan"
+SORT deadline ASC
+```
+
+## Open tasks (all projects)
+
+```dataview
+TASK
+FROM "Projects"
+WHERE !completed
+GROUP BY file.link
+LIMIT 20
 ```
 
 ## Recently changed

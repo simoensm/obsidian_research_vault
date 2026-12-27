@@ -11,11 +11,7 @@
       "template": "[[{{citekey}}]]"
     }
   ],
-  "exportFormats": [],
-  "citeSuggestTemplate": "[[{{citekey}}]]",
-  "openNoteAfterImport": true,
-  "whichNotesToOpenAfterImport": "first-imported-note",
-  "importFormats": [
+  "exportFormats": [
     {
       "name": "Paper note",
       "outputPathTemplate": "Papers/{{citekey}}.md",
@@ -24,5 +20,8 @@
       "templatePath": "Templates/zotero-import-paper.md"
     }
   ],
+  "citeSuggestTemplate": "[[{{citekey}}]]",
+  "openNoteAfterImport": true,
+  "whichNotesToOpenAfterImport": "first-imported-note",
   "pdfUtility": "pdfjs"
 }

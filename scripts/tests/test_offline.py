@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import vaultlib as vl  # noqa: E402
 import check_versions as cv  # noqa: E402
+import extract_fulltext as ef  # noqa: E402
 
 BIB = r"""
 @article{Smith2020_Deep,
@@ -104,6 +105,18 @@ class VersionTests(unittest.TestCase):
         flags = cv.crossref_flags(msg)
         self.assertIn("retraction notice (10.1/r)", flags)
         self.assertIn("preprint: 10.1101/abc", flags)
+
+
+class FulltextTests(unittest.TestCase):
+    def test_clean(self):
+        raw = "Title\n\nAbstract\nWe pre-\nsent a #new method [[x]].\n12\n\f1 Introduction\nText here."
+        text, pages = ef.clean_text(raw)
+        self.assertEqual(pages, 2)
+        self.assertIn("## Abstract", text)
+        self.assertIn("We present a \\#new method [ [x] ].", text)
+        self.assertIn("## 1 Introduction", text)
+        self.assertIn("###### p. 2", text)
+        self.assertNotIn("\n12\n", text)
 
 
 if __name__ == "__main__":

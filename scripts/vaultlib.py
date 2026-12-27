@@ -29,7 +29,7 @@ DEFAULT_BIB = ROOT / "References" / "library.bib"
 
 # Folders the link tools ignore.
 IGNORED_DIRS = {".git", ".obsidian", ".github", ".claude", "Templates", "scripts",
-                "attachments", "node_modules", ".trash"}
+                "attachments", "fulltext", "node_modules", ".trash"}
 
 
 def iter_notes(root: Path = ROOT):

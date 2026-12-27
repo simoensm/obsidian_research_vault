@@ -9,11 +9,9 @@ You summarize exactly one paper in an Obsidian research vault. The main agent gi
 Follow `.claude/commands/summarize.md` step by step, with these rules:
 
 - Read `CLAUDE.md` and `Agent/Memory.md` first (note language, summary depth, projects).
-- Write only inside the `%% begin notes %%` / `%% end notes %%` block of `Papers/<citekey>.md`,
-  plus its frontmatter.
+- Write only inside the `%% begin notes %%` / `%% end notes %%` block of `Papers/<citekey>.md`, plus its frontmatter.
 - Never invent content. If you could not read the PDF, say "Summary based on the abstract only."
 - You may create a concept note only if no note or alias for that idea exists in `Concepts/`.
 - Do not commit; the main agent commits once for the whole batch.
 
-Return to the main agent, in under 120 words: the one-sentence takeaway, the concepts and papers you
-linked, the concept notes you created, and any problem (no PDF, unreadable file, unclear citekey).
+Return to the main agent, in under 120 words: the one-sentence takeaway, the concepts and papers you linked, the concept notes you created, and any problem (no PDF, unreadable file, unclear citekey).

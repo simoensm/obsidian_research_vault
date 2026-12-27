@@ -121,7 +121,7 @@ def main() -> int:
         text = p.read_text(encoding="utf-8", errors="replace")
         fm_text, body = vl.split_frontmatter(text)
         for t in vl.wikilink_targets(fm_text + "\n" + strip_code(body)):
-            if t.startswith("Templates/") or "{{" in t:
+            if t.startswith("Templates/") or "{{" in t or t.endswith("_fulltext"):
                 continue
             dest = resolve(t, p, by_stem, by_rel)
             if dest is None:

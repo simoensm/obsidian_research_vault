@@ -15,6 +15,14 @@
     {
       "folder": "Inbox",
       "template": "Templates/thinking-note.md"
+    },
+    {
+      "folder": "Brainstorm",
+      "template": "Templates/idea.md"
+    },
+    {
+      "folder": "Drafts",
+      "template": "Templates/draft-section.md"
     }
   ]
 }

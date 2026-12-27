@@ -1,0 +1,9 @@
+{
+  "id": "research-vault-tools",
+  "name": "Research Vault Tools",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Import a paper from Zotero together with its full text, and manage full texts of paper notes.",
+  "author": "Research Vault",
+  "isDesktopOnly": true
+}

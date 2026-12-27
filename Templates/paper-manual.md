@@ -22,8 +22,7 @@ imported: <% tp.date.now("YYYY-MM-DD") %>
 # <% tp.file.title %>
 
 > [!warning] Manual note
-> This paper was not imported from Zotero. Add it to Zotero as soon as you can so it
-> lands in `References/library.bib`, otherwise it cannot be cited from your bibliography.
+> This paper was not imported from Zotero. Add it to Zotero as soon as you can so it lands in `References/library.bib`, otherwise it cannot be cited from your bibliography.
 
 ## Abstract
 

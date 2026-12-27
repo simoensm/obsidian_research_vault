@@ -5,9 +5,7 @@ tags: [index]
 
 # Papers index
 
-Every source you read lives here as `Papers/<citekey>.md`. The citekey comes from Zotero
-(Better BibTeX), so the same key works in Obsidian links (`[[citekey]]`), in LaTeX
-(`\cite{citekey}`) and in Pandoc (`[@citekey]`).
+Every source you read lives here as `Papers/<citekey>.md`. The citekey comes from Zotero (Better BibTeX), so the same key works in Obsidian links (`[[citekey]]`), in LaTeX (`\cite{citekey}`) and in Pandoc (`[@citekey]`).
 
 ## All papers
 

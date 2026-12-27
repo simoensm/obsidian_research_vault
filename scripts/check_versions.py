@@ -294,6 +294,8 @@ def update_notes(results: list[dict]) -> int:
     n = 0
     notes = {}
     for p in vl.PAPERS.rglob("*.md") if vl.PAPERS.exists() else []:
+        if "fulltext" in p.parts:
+            continue
         fm = vl.read_frontmatter(p)
         notes[str(fm.get("citekey") or p.stem)] = p
     for r in results:

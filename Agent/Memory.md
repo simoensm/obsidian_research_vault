@@ -5,9 +5,7 @@ updated:
 
 # Agent memory
 
-The AI agent reads this file at the start of every session and updates it at the end.
-Edit it freely: it is how you tell the agent who you are and what you are working on.
-Run `/setup-vault` once to fill it in through a short interview.
+The AI agent reads this file at the start of every session and updates it at the end. Edit it freely: it is how you tell the agent who you are and what you are working on. Run `/setup-vault` once to fill it in through a short interview.
 
 ## About me
 

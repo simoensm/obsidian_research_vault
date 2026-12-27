@@ -50,11 +50,16 @@ imported: {{importDate | format("YYYY-MM-DD")}}
 
 {% endfor %}
 
+## Full text
+
+<!-- fulltext -->
+> [!abstract] Full text
+> [[{{citekey}}_fulltext|Open the full text]] (Cmd/Ctrl-click to open it beside this note)
+
 {% persist "notes" %}{% if isFirstImport %}
 ## Synthesis
 
-> Everything between the hidden "persist" markers is kept when you re-import this paper from Zotero.
-> Fill it in yourself, or ask the agent: `/summarize {{citekey}}`
+> Everything between the hidden "persist" markers is kept when you re-import this paper from Zotero. Fill it in yourself, or ask the agent: `/summarize {{citekey}}`
 
 **One-sentence takeaway:**
 
